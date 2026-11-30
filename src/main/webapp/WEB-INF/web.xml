@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                      https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+         version="6.1">
+
+    <context-param>
+        <param-name>contextName1</param-name>
+        <param-value>value1</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>contextName2</param-name>
+        <param-value>value2</param-value>
+    </context-param>
+
+    <listener>
+        <listener-class>ru.academits.HelloWorldServletXml.HelloWorldListenerXml</listener-class>
+    </listener>
+
+    <filter>
+        <filter-name>HelloWorldFilterXml</filter-name>
+        <filter-class>ru.academits.HelloWorldServletXml.HelloWorldFilterXml</filter-class>
+    </filter>
+
+    <filter-mapping>
+        <filter-name>HelloWorldFilterXml</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <servlet>
+        <servlet-name>HelloWorldServletXml</servlet-name>
+        <servlet-class>ru.academits.HelloWorldServletXml.HelloWorldServletXml</servlet-class>
+        <init-param>
+            <param-name>servletName1</param-name>
+            <param-value>value1</param-value>
+        </init-param>
+
+        <init-param>
+            <param-name>servletName2</param-name>
+            <param-value>value2</param-value>
+        </init-param>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HelloWorldServletXml</servlet-name>
+        <url-pattern>/servlet2</url-pattern>
+    </servlet-mapping>
+
+    <display-name>TODO List Servlet</display-name>
+</web-app>
